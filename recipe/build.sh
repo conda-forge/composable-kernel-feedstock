@@ -67,7 +67,7 @@ if [[ -r /sys/fs/cgroup/memory.max ]]; then
     fi
 fi
 AVAIL_MEM_GB=$(( AVAIL_MEM_KB / 1024 / 1024 ))
-MEM_THREADS=$(( AVAIL_MEM_GB / 16 ))
+MEM_THREADS=$(( AVAIL_MEM_GB / 24 ))
 if (( MEM_THREADS < 1 )); then
     MEM_THREADS=1
 fi
