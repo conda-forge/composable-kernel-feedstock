@@ -12,7 +12,7 @@ source:
   sha256: ace080bd7a0cbd4abb94d515d9bf08158aa8d5e94901730b71403000192b2dfa
 
 build:
-  number: 0
+  number: 1
   skip:
     - not linux
     - hip_compiler_version in (None, "None")
@@ -29,7 +29,7 @@ outputs:
         - cmake
         - ninja
         # CK's CMake requires a Python 3 interpreter for its code generation
-        - python
+        - python ${{ python_min }}.*
       host:
         # rocm-core is a host dependency by convention, see
         # https://github.com/conda-forge/rocm-core-feedstock/issues/21
